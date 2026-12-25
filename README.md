@@ -93,7 +93,7 @@ Windows 用户可以下载 `dist/学习计划.exe`。程序是便携式版本，
 需要 Windows 10/11、Windows PowerShell 5.1、.NET Framework 4.8 和 64 位 Windows 环境。在项目根目录运行：
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\\build.ps1
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
 ```
 
 构建结果会生成在 `build/学习计划.exe`。
