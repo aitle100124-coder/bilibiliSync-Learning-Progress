@@ -1,0 +1,22 @@
+# Build output and local data
+build/
+学习计划/
+data/
+outputs/
+旧版备份/
+*.dat
+*.log
+*.tmp
+*.pdb
+*.user
+*.suo
+.vs/
+node_modules/.cache/
+
+# Local machine files
+*.lnk
+.DS_Store
+Thumbs.db
+
+# Personal test copies and generated binaries
+work/
