@@ -98,6 +98,28 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
 
 构建结果会生成在 `build/学习计划.exe`。
 
+## 界面预览
+
+### 扫码登录
+
+![扫码登录](screenshots/01-login.png)
+
+### 学习总览
+
+![学习总览](screenshots/02-overview.png)
+
+### 课程详情与学习进度
+
+![课程详情](screenshots/03-course-detail.png)
+
+### 课程管理
+
+![课程管理](screenshots/04-course-management.png)
+
+### 桌面学习进度悬浮窗
+
+![桌面学习进度悬浮窗](screenshots/05-desktop-widget.png)
+
 ## 隐私说明
 
 项目不会在仓库中保存 B 站账号信息、Cookie、Token、登录缓存、本地课程数据、观看记录、学习进度、个人路径、设备信息、测试文件或备份文件。所有运行数据只保存在用户自己的本地数据目录中。二次开发时，不要将程序运行目录下的 `data` 文件夹提交到 Git。
