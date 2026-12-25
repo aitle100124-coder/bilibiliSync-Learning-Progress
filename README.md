@@ -66,6 +66,28 @@
 - 液态玻璃效果使用 OpenGL 和 GLSL 实现
 - 显卡不支持液态玻璃渲染时自动使用基础 WPF 样式
 
+## 界面预览
+
+### 扫码登录
+
+![扫码登录](screenshots/01-login.png)
+
+### 学习总览
+
+![学习总览](screenshots/02-overview.png)
+
+### 课程详情与学习进度
+
+![课程详情](screenshots/03-course-detail.png)
+
+### 课程管理
+
+![课程管理](screenshots/04-course-management.png)
+
+### 桌面学习进度悬浮窗
+
+![桌面学习进度悬浮窗](screenshots/05-desktop-widget.png)
+
 ## 技术栈
 
 - C#、WPF、.NET Framework 4.8
@@ -97,28 +119,6 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
 ```
 
 构建结果会生成在 `build/学习计划.exe`。
-
-## 界面预览
-
-### 扫码登录
-
-![扫码登录](screenshots/01-login.png)
-
-### 学习总览
-
-![学习总览](screenshots/02-overview.png)
-
-### 课程详情与学习进度
-
-![课程详情](screenshots/03-course-detail.png)
-
-### 课程管理
-
-![课程管理](screenshots/04-course-management.png)
-
-### 桌面学习进度悬浮窗
-
-![桌面学习进度悬浮窗](screenshots/05-desktop-widget.png)
 
 ## 隐私说明
 
